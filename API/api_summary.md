@@ -1,15 +1,8 @@
-
 # API Integration Summary
 
 ## 1. What is a REST API?
 
 A REST API (Representational State Transfer) allows applications to communicate with each other over the internet using HTTP requests.
-
-Common HTTP methods:
-- GET: Retrieve data
-- POST: Create new data
-- PUT: Update existing data
-- DELETE: Remove data
 
 ## 2. GitHub API
 
@@ -57,6 +50,20 @@ Example:
 
 curl https://api.github.com/users/praptisharma11 | jq '{name, followers, public_repos}'
 
+### jq Filter Used
+
+The jq filter used in this project was:
+
+{ name: .name, repos: .public_repos, followers: .followers, joined: .created_at }
+
+Explanation:
+- {} creates a new JSON object.
+- name, repos, followers and joined are the output field names.
+- .name, .public_repos, .followers and .created_at extract values from the GitHub API response.
+
+HTTP Status Codes Observed:
+- 200 means the API request was successful.
+- 404 means the requested resource was not found.
 ## 6. Conclusion
 
 This task helped me understand REST APIs, HTTP requests, JSON responses and command-line tools.
