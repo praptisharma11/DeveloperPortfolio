@@ -1,4 +1,3 @@
-
 # Linux System Profile
 
 ## Student Information
@@ -6,37 +5,70 @@
 - Course: B.Tech Computer Science and Engineering
 - University: K.R. Mangalam University
 
-## 1. CPU Information
-Command used: `lscpu`
+## 1. Hardware and System Specifications
 
-CPU model and architecture details are recorded in commands_output.txt.
+| Component | Specification |
+|---|---|
+| CPU Model | AMD Ryzen AI 5 330 w/ Radeon 820M |
+| CPU Cores | 4 |
+| Logical CPUs | 8 |
+| Total RAM (WSL) | 7.3 GiB |
+| Used RAM | 523 MiB |
+| Available RAM | 6.8 GiB |
+| Primary Virtual Storage | 1 TB |
+| Storage Type | WSL2 Virtual Disk |
+| Physical Storage Capacity | 512 GB |
+| Physical Storage Type | SSD |
+| SSD Model | MTFDKBA512QGN-1BN1AABGA |
+| Operating System | Ubuntu 26.04.1 LTS |
+| Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
 
-## 2. Memory Information
-Command used: `free -h`
+## 2. Commands Used
 
-Total, used and available RAM details are recorded in commands_output.txt.
+- lscpu
+- free -h
+- lsblk -o NAME,SIZE,TYPE,ROTA,MODEL
+- cat /etc/os-release
+- uname -a
 
-## 3. Storage Information
-Command used: `lsblk -o NAME,SIZE,TYPE,ROTA,MODEL`
+## 3. Binary Number Representation
 
-Disk and storage device details are recorded in commands_output.txt.
+### Decimal 75 to Binary
 
-## 4. Operating System
-Command used: `cat /etc/os-release`
+| Division | Quotient | Remainder |
+|---|---|---|
+| 75 / 2 | 37 | 1 |
+| 37 / 2 | 18 | 1 |
+| 18 / 2 | 9 | 0 |
+| 9 / 2 | 4 | 1 |
+| 4 / 2 | 2 | 0 |
+| 2 / 2 | 1 | 0 |
+| 1 / 2 | 0 | 1 |
 
-## 5. Kernel Information
-Command used: `uname -a`
+Reading the remainders from bottom to top:
 
-## 6. Binary Conversion
-
-### Decimal to Binary
 75 (Decimal) = 1001011 (Binary)
 
-### Binary to Decimal
+### Binary 110101 to Decimal
+
+Using the positional weight method:
+
+= (1 x 2^5) + (1 x 2^4) + (0 x 2^3) + (1 x 2^2) + (0 x 2^1) + (1 x 2^0)
+
+= 32 + 16 + 0 + 4 + 0 + 1
+
+= 53
+
 110101 (Binary) = 53 (Decimal)
 
-## Conclusion
-Linux system information was collected using basic
-Linux terminal commands. Binary number conversions
-were also completed successfully.
+### Why Computers Use Binary
 
+Computers use binary because electronic circuits
+can reliably represent two states, ON and OFF,
+using 1 and 0.
+
+## Conclusion
+
+Linux system information was collected using basic
+Linux terminal commands, and binary number conversions
+were performed using division and positional weight methods.
