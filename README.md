@@ -85,3 +85,7 @@ c9b35ab docs: update portfolio documentation
 4bb9213 data: add GitHub and JSONPlaceholder API responses and summary
 b39a8a5 feat: complete Linux shell scripting tasks
 ```
+
+## Additional Portfolio Evidence
+
+- [Website Projects and Contact](Screenshots/website_projects_contact.png)
